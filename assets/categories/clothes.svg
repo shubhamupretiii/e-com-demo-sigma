@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="studioGlow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#FFF4DC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F2EBD9" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="softShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2B2626" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2B2626" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassHi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#2B2626" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#studioGlow)"/>
+  <circle cx="200" cy="196" r="142" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="200" cy="196" r="142" fill="none" stroke="#C0C4CC" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.55"/>
+  <ellipse cx="200" cy="316" rx="108" ry="22" fill="url(#softShadow)"/>
+  
+  <g filter="url(#drop)">
+    <path d="M108 118 L66 154 L56 238 L92 246 L108 188 L108 282 L212 282 L212 188 L228 246 L264 238 L254 154 L212 118 L184 110 Q160 132 136 110 Z" fill="#FFF9EC" stroke="#2B2626" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M136 110 Q160 134 184 110" fill="none" stroke="#C62828" stroke-width="6"/>
+    <path d="M210 144 L172 176 L158 262 L192 268 L208 214 L208 302 L322 302 L322 214 L336 268 L364 262 L352 176 L312 144 Z" fill="#C62828" stroke="#2B2626" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="208" y="232" width="114" height="16" fill="#FFF4DC"/>
+    <rect x="148" y="274" width="128" height="32" rx="10" fill="#7D9EC0" stroke="#2B2626" stroke-width="3"/>
+    <line x1="168" y1="290" x2="256" y2="290" stroke="#FFF4DC" stroke-width="3" stroke-dasharray="6 6"/>
+  </g>
+
+</svg>

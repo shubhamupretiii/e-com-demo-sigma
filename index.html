@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Tote &amp; Toast — Clothes &amp; Fresh Groceries</title>
+  <meta name="description" content="Shop soft everyday clothes and crisp farm-fresh groceries together in one cheerful tote. Fast demo storefront with local cart and wishlist.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+</head>
+<body class="has-intro">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <!-- Landing Laptop Zoom-In Reveal -> exposes real store hero -->
+    <section class="laptop-intro" id="laptop-intro" aria-label="Welcome to Tote and Toast">
+      <div class="laptop-intro__stage" id="laptop-stage">
+        <div class="hero__bg-ring" aria-hidden="true"></div>
+        <div class="hero__bg-ring hero__bg-ring--two" aria-hidden="true"></div>
+
+        <!-- Layer 1: Real Store Hero underneath -->
+        <div class="hero-under" id="hero-under">
+          <div class="container hero__grid">
+            <div class="hero__copy">
+              <span class="hero__eyebrow"><span class="hero__eyebrow-dot" aria-hidden="true"></span> Clothes &amp; Groceries &bull; One Tote</span>
+              <h1 class="hero__title">Fresh picks &amp; <span class="hero__title-accent">comfy fits</span> at your door.</h1>
+              <p class="hero__lead">Pair soft organic tees, cozy kids hoodies, and breezy linen with orchard apples, sweet berries, and pantry favorites — delivered together on your schedule.</p>
+              <div class="hero__ctas">
+                <a class="btn btn--primary btn--lg" href="clothes.html">Shop Clothes</a>
+                <a class="btn btn--cream btn--lg" href="grocery.html">Shop Groceries</a>
+              </div>
+              <div class="hero__stats" aria-label="Store highlights">
+                <div class="hero__stat"><strong>24</strong><span>Curated Picks</span></div>
+                <div class="hero__stat"><strong>2 hr</strong><span>Grocery Windows</span></div>
+                <div class="hero__stat"><strong>₹999+</strong><span>Free Delivery</span></div>
+              </div>
+            </div>
+
+            <div class="hero__stage-wrap">
+              <div class="hero__stage" id="hero-stage">
+                <div class="hero__platter">
+                  <div class="hero__platter-center">
+                    <img src="assets/hero/tote-center.svg" alt="Smiling Tote and Toast shopping bag filled with fresh greens and clothes" width="400" height="400" fetchpriority="high">
+                  </div>
+                </div>
+
+                <a class="hero-float hero-float--tee" href="product.html?id=cl-01" aria-label="Ribbed Crewneck Tee">
+                  <img src="assets/products/cl-01.svg" alt="Ribbed Crewneck Tee" width="160" height="160">
+                  <span class="hero-float__label">Crew Tee ₹699</span>
+                </a>
+
+                <a class="hero-float hero-float--apples" href="product.html?id=gr-01" aria-label="Honeycrisp Apples">
+                  <img src="assets/products/gr-01.svg" alt="Honeycrisp Apples" width="160" height="160">
+                  <span class="hero-float__label">Apples ₹199</span>
+                </a>
+
+                <a class="hero-float hero-float--dress" href="product.html?id=cl-05" aria-label="Linen Wrap Dress">
+                  <img src="assets/products/cl-05.svg" alt="Linen Wrap Dress" width="160" height="160">
+                  <span class="hero-float__label">Wrap Dress ₹1,999</span>
+                </a>
+
+                <a class="hero-float hero-float--milk" href="product.html?id=gr-06" aria-label="Organic Whole Milk">
+                  <img src="assets/products/gr-06.svg" alt="Organic Whole Milk" width="160" height="160">
+                  <span class="hero-float__label">Whole Milk ₹119</span>
+                </a>
+
+                <span class="hero-float__pill">WELCOME10 &bull; 10% OFF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Layer 2: Fullscreen Realistic Laptop Overlay (NO navbar at landing) -->
+        <div class="laptop-layer" id="laptop-layer">
+          <div class="laptop-brand-tag" id="laptop-brand-tag" aria-hidden="true">
+            <img src="assets/favicon.svg" alt="" width="30" height="30">
+            <span>Tote <b>&amp;</b> Toast</span>
+          </div>
+
+          <div class="laptop-rig" id="laptop-rig">
+            <div class="laptop-lid-outer">
+              <div class="laptop-lid">
+                <div class="laptop-notch" aria-hidden="true">
+                  <span class="laptop-cam-lens"></span>
+                </div>
+                <div class="laptop-screen">
+                  <div class="laptop-screen__glare" aria-hidden="true"></div>
+                  <div class="laptop-screen__bar" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="laptop-screen__inner" id="laptop-welcome">
+                    <span class="laptop-screen__pill">Tote &amp; Toast</span>
+                    <p class="laptop-screen__title">Welcome to<br>our <span>E-Store</span></p>
+                    <p class="laptop-screen__sub">Soft everyday clothes &amp; farm-fresh groceries in one tote.</p>
+                    <div class="laptop-screen__badge-row" aria-hidden="true">
+                      <span class="laptop-screen__mini">Clothes</span>
+                      <span class="laptop-screen__mini">Grocery</span>
+                      <span class="laptop-screen__mini">Free ₹999+</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="laptop-chin" aria-hidden="true">
+                  <span class="laptop-chin__dot"></span>
+                </div>
+              </div>
+            </div>
+            <div class="laptop-hinge" aria-hidden="true"></div>
+            <div class="laptop-keyboard-deck" aria-hidden="true">
+              <div class="laptop-keys"></div>
+            </div>
+            <div class="laptop-base" aria-hidden="true">
+              <div class="laptop-base-notch"></div>
+            </div>
+            <div class="laptop-shadow" aria-hidden="true"></div>
+          </div>
+
+          <!-- Layer 3: Corner "Scroll to explore" cue -->
+          <div class="scroll-cue" id="scroll-cue" aria-hidden="true">
+            <span>Scroll to explore</span>
+            <span class="scroll-cue__arrow">&darr;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip" aria-label="Why shop with us">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h12v10H2zM14 10h4l4 4v3h-8z"/><circle cx="6.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg>
+          </div>
+          <div><strong>Same-Day Drop</strong><span>Chilled tote windows</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div><strong>Freshness First</strong><span>Checked before packing</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7.5 7.5 0 0 1 19 8l1 4M18.4 15A7.5 7.5 0 0 1 5 16l-1-4"/></svg>
+          </div>
+          <div><strong>30-Day Swaps</strong><span>Easy size exchanges</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-item__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/></svg>
+          </div>
+          <div><strong>One Cart Magic</strong><span>Clothes + pantry together</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rotating 3D Category Showcase -->
+    <section class="section category-showcase" aria-labelledby="cat-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Pick Your Aisle</span>
+            <h2 id="cat-heading">Two cozy aisles, one happy tote.</h2>
+          </div>
+          <p class="section-subtitle">Explore thoughtfully made basics for the whole family alongside farm-fresh groceries picked daily.</p>
+        </div>
+
+        <div class="category-grid">
+          <article class="cat-card cat-card--cream" data-tilt-showcase="left">
+            <div class="cat-card__body">
+              <span class="badge badge--red">12 Styles</span>
+              <h3 class="cat-card__title">Clothes</h3>
+              <p class="cat-card__desc">Soft combed cottons, breezy linen dresses, and playground-ready layers.</p>
+              <div class="cat-card__chips">
+                <a class="cat-card__chip" href="clothes.html?sub=Men">Men</a>
+                <a class="cat-card__chip" href="clothes.html?sub=Women">Women</a>
+                <a class="cat-card__chip" href="clothes.html?sub=Kids">Kids</a>
+              </div>
+              <a class="btn btn--primary" href="clothes.html">Explore Clothes</a>
+            </div>
+            <div class="cat-card__media">
+              <img src="assets/categories/clothes.svg" alt="Illustrated stack of cream shirt, cherry red sweater and folded blue denim" width="400" height="400" loading="lazy">
+            </div>
+          </article>
+
+          <article class="cat-card" data-tilt-showcase="right">
+            <div class="cat-card__body">
+              <span class="badge badge--green">12 Fresh Picks</span>
+              <h3 class="cat-card__title">Grocery</h3>
+              <p class="cat-card__desc">Crisp orchard apples, chilled whole milk, crunchy kettle chips, and pantry staples.</p>
+              <div class="cat-card__chips">
+                <a class="cat-card__chip" href="grocery.html?sub=Fruits">Fruits</a>
+                <a class="cat-card__chip" href="grocery.html?sub=Dairy">Dairy</a>
+                <a class="cat-card__chip" href="grocery.html?sub=Snacks">Snacks</a>
+              </div>
+              <a class="btn btn--primary" href="grocery.html">Explore Grocery</a>
+            </div>
+            <div class="cat-card__media">
+              <img src="assets/categories/grocery.svg" alt="Woven basket overflowing with apples, glass milk bottle, and fresh greens" width="400" height="400" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products (3D tilt-in cards on scroll) -->
+    <section class="section section--cream featured-stage" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Weekly Favorites</span>
+            <h2 id="featured-heading">Most loved right now.</h2>
+          </div>
+          <a class="btn btn--outline" href="search.html">View All 24 Picks</a>
+        </div>
+        <div class="product-grid" id="featured-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Offers & Demo Coupons -->
+    <section class="section" aria-labelledby="offers-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Sweet Savings</span>
+            <h2 id="offers-heading">Tap a demo coupon, save at cart.</h2>
+          </div>
+          <p class="section-subtitle">Apply any code right inside your cart to test our instant price summary and free-shipping bar.</p>
+        </div>
+        <div class="offers-grid">
+          <div class="offer-card offer-card--red" data-offer-card>
+            <span class="badge badge--cream" style="width:fit-content;">New Shoppers</span>
+            <h3>10% Off Everything</h3>
+            <p style="margin:0; opacity:0.94;">Mix tees, hoodies, fruit, and snacks with no minimum spend required.</p>
+            <div class="offer-card__code-row">
+              <span class="offer-card__code">WELCOME10</span>
+              <button class="btn btn--cream btn--sm" type="button" data-copy-code="WELCOME10">Copy</button>
+            </div>
+          </div>
+          <div class="offer-card offer-card--cream" data-offer-card>
+            <span class="badge badge--red" style="width:fit-content;">Fresh Aisle</span>
+            <h3>20% Off Groceries</h3>
+            <p class="muted" style="margin:0;">Save on crisp produce, dairy, snacks, and staples on baskets ₹300+.</p>
+            <div class="offer-card__code-row">
+              <span class="offer-card__code">FRESH20</span>
+              <button class="btn btn--primary btn--sm" type="button" data-copy-code="FRESH20">Copy</button>
+            </div>
+          </div>
+          <div class="offer-card" data-offer-card>
+            <span class="badge badge--cream" style="width:fit-content;">Big Tote Bundle</span>
+            <h3>₹200 Off ₹1,999+</h3>
+            <p class="muted" style="margin:0;">Stock the fridge and refresh the closet in a single order to unlock ₹200 off.</p>
+            <div class="offer-card__code-row">
+              <span class="offer-card__code">TOTE200</span>
+              <button class="btn btn--primary btn--sm" type="button" data-copy-code="TOTE200">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Combo Feature Band -->
+    <section class="section" style="padding-top:0;" aria-labelledby="combo-heading">
+      <div class="container">
+        <div class="combo-banner">
+          <div style="display:flex; flex-direction:column; gap:14px; align-items:flex-start;">
+            <span class="section-kicker" style="margin:0;">Bundle Idea</span>
+            <h2 id="combo-heading" style="margin:0;">Sunday Brunch &amp; Cozy Lounge Kit</h2>
+            <p class="muted" style="margin:0; max-width:460px;">Pair a buttery Oat Cranberry Cookie box, Greek Honey Yogurt, and Sweet Strawberries with our Striped Cotton Hoodie or Cropped Knit Cardigan.</p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; padding-top:6px;">
+              <a class="btn btn--primary" href="grocery.html?sub=Snacks">Browse Snacks</a>
+              <a class="btn btn--outline" href="clothes.html?sub=Kids">Browse Kids</a>
+            </div>
+          </div>
+          <div class="combo-banner__visual">
+            <a class="combo-banner__tile" href="product.html?id=gr-10"><img src="assets/products/gr-10.svg" alt="Oat Cranberry Cookies" width="240" height="240" loading="lazy"></a>
+            <a class="combo-banner__tile" href="product.html?id=gr-02"><img src="assets/products/gr-02.svg" alt="Sweet Strawberries" width="240" height="240" loading="lazy"></a>
+            <a class="combo-banner__tile" href="product.html?id=cl-06"><img src="assets/products/cl-06.svg" alt="Cropped Knit Cardigan" width="240" height="240" loading="lazy"></a>
+            <a class="combo-banner__tile" href="product.html?id=cl-09"><img src="assets/products/cl-09.svg" alt="Striped Cotton Hoodie" width="240" height="240" loading="lazy"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

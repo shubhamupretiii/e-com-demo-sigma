@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>About Us — Tote &amp; Toast</title>
+  <meta name="description" content="Meet Tote &amp; Toast — why we pack soft everyday clothing and crisp farm-fresh groceries together in one cheerful tote.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/info.css">
+</head>
+<body data-info-page="about">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div id="breadcrumbs"></div>
+        <h1 class="page-hero__title">About Tote &amp; Toast</h1>
+        <p class="page-hero__desc">A playful neighborhood store idea where your favorite soft crewneck tee and morning strawberries ride home together.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container story-split">
+        <div data-reveal>
+          <span class="section-kicker">Our Story</span>
+          <h2>Fewer errands, happier mornings.</h2>
+          <p class="muted">We started with a tiny wish: what if weekly grocery runs felt as cozy and thoughtfully curated as your favorite neighborhood clothing boutique? Instead of juggling two carts and five delivery windows, Tote &amp; Toast brings soft organic apparel and crisp pantry staples under one cream-and-red roof.</p>
+          <p class="muted">This build is a frontend-only demonstration crafted with vanilla HTML, CSS, ES modules, GSAP + ScrollTrigger, and Lenis smooth scrolling.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;">
+            <a class="btn btn--primary" href="clothes.html">Shop Clothes</a>
+            <a class="btn btn--cream" href="grocery.html">Shop Groceries</a>
+          </div>
+        </div>
+        <div class="story-media" data-reveal>
+          <img src="assets/categories/grocery.svg" alt="Illustrated basket of fresh produce and milk bottle" width="400" height="400">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">What Matters</span>
+            <h2>Three simple promises.</h2>
+          </div>
+        </div>
+        <div class="info-grid info-grid--3">
+          <div class="value-card" data-reveal>
+            <span class="value-card__num">01</span>
+            <h3>Soft &amp; Honest Fabrics</h3>
+            <p class="muted" style="margin:0;">Combed organic cottons, enzyme-washed linen, and tagless kids essentials made to survive endless laundry days.</p>
+          </div>
+          <div class="value-card" data-reveal>
+            <span class="value-card__num">02</span>
+            <h3>Morning-Fresh Produce</h3>
+            <p class="muted" style="margin:0;">Hand-checked fruits, crisp baby spinach, and chilled glass-bottle dairy kept cool in insulated totes.</p>
+          </div>
+          <div class="value-card" data-reveal>
+            <span class="value-card__num">03</span>
+            <h3>Joyful, Clutter-Free Shopping</h3>
+            <p class="muted" style="margin:0;">Fast filters, clear pricing, big friendly tap targets, and smooth scrolling built mobile-first.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script type="module" src="js/pages/info.js"></script>
+</body>
+</html>

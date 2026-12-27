@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Grocery — Tote &amp; Toast</title>
+  <meta name="description" content="Shop fresh Fruits, Vegetables, Dairy, Snacks, and Pantry Staples with quick inline quantity steppers and same-day chilled tote delivery.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/catalog.css">
+</head>
+<body data-catalog="grocery">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div id="breadcrumbs"></div>
+        <h1 class="page-hero__title">Fresh Grocery</h1>
+        <p class="page-hero__desc">Crisp orchard fruit, tender greens, pasture-raised dairy, crunchy snacks, and pantry staples. Use the quick stepper to fill your tote in seconds.</p>
+      </div>
+    </section>
+
+    <div class="container catalog-layout">
+      <!-- Filter Sidebar (Desktop) / Bottom Sheet (Mobile) -->
+      <aside class="filter-panel" id="filter-panel" aria-label="Filters" aria-hidden="false">
+        <div class="filter-panel__handle" aria-hidden="true"></div>
+        <div class="filter-panel__head">
+          <h2>Filters</h2>
+          <button class="icon-btn filter-panel__close" type="button" id="filter-close" aria-label="Close filters">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <div class="filter-panel__body" id="filter-body"></div>
+        <div class="filter-panel__foot">
+          <button class="btn btn--outline btn--sm" type="button" id="filter-reset">Reset</button>
+          <button class="btn btn--primary btn--sm btn--apply" type="button" id="filter-apply" style="flex:1;">Show Results</button>
+        </div>
+      </aside>
+
+      <section aria-label="Grocery catalog">
+        <div class="subcat-bar" id="subcat-bar" role="group" aria-label="Aisle filter"></div>
+
+        <div class="catalog-toolbar">
+          <div class="catalog-toolbar__left">
+            <button class="btn btn--outline btn--sm filter-toggle-btn" type="button" id="filter-open" aria-expanded="false" aria-controls="filter-panel">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M7 12h10M10 18h4"/></svg>
+              Filters
+            </button>
+            <span class="catalog-count" id="catalog-count" aria-live="polite">Loading...</span>
+          </div>
+          <div class="catalog-toolbar__right">
+            <label class="sr-only" for="sort-select">Sort groceries</label>
+            <select id="sort-select" class="sort-select">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+              <option value="newest">Fresh Arrivals</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="active-filters" id="active-filters"></div>
+        <div class="product-grid product-grid--3" id="catalog-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script type="module" src="js/pages/catalog.js"></script>
+</body>
+</html>

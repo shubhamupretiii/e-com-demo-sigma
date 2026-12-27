@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="studioGlow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#FAF8F2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F2EBD9" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="softShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2B2626" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2B2626" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassHi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#2B2626" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#studioGlow)"/>
+  <circle cx="200" cy="196" r="142" fill="#FFF4DC" opacity="0.65"/>
+  <circle cx="200" cy="196" r="142" fill="none" stroke="#C0C4CC" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.55"/>
+  <ellipse cx="200" cy="316" rx="108" ry="22" fill="url(#softShadow)"/>
+  
+  <g filter="url(#drop)">
+    <path d="M108 232 Q200 264 292 232 Q278 308 200 308 Q122 308 108 232 Z" fill="#FFF4DC" stroke="#2B2626" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M152 152 Q122 146 114 186 Q108 236 156 244 Q188 248 202 206 Q204 164 176 154 Z" fill="#C62828" stroke="#2B2626" stroke-width="3"/>
+    <path d="M244 150 Q210 144 198 186 Q192 238 242 246 Q284 248 292 198 Q292 158 262 150 Z" fill="#D93B30" stroke="#2B2626" stroke-width="3"/>
+    <path d="M200 120 Q162 114 154 158 Q148 212 200 220 Q252 212 246 158 Q238 114 200 120 Z" fill="#C62828" stroke="#2B2626" stroke-width="3"/>
+    <ellipse cx="180" cy="152" rx="11" ry="22" transform="rotate(-18 180 152)" fill="#FFF4DC" opacity="0.45"/>
+    <ellipse cx="268" cy="182" rx="8" ry="18" transform="rotate(14 268 182)" fill="#FFF4DC" opacity="0.35"/>
+    <path d="M200 124 Q202 98 212 88" fill="none" stroke="#5A3921" stroke-width="6" stroke-linecap="round"/>
+    <path d="M206 106 Q234 86 244 106 Q226 122 206 106 Z" fill="#4E8C4A" stroke="#2B2626" stroke-width="2.5"/>
+    <path d="M108 232 Q200 264 292 232 Q284 266 200 266 Q116 266 108 232 Z" fill="#EFE1C2" stroke="#2B2626" stroke-width="2.5"/>
+  </g>
+
+</svg>

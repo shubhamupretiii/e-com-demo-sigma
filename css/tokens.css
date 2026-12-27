@@ -1,0 +1,98 @@
+/* =========================================================
+   Tote & Toast — Design Tokens
+   Rule: Silver (#C0C4CC) is ONLY for borders & decoration,
+         NEVER for text.
+   ========================================================= */
+
+:root {
+  /* Core Palette */
+  --cream: #FFF4DC;
+  --cream-soft: #FFF9EC;
+  --offwhite: #FAF8F2;
+  --surface: #FFFFFF;
+  --red: #C62828;
+  --red-dark: #9E1F1F;
+  --red-soft: #FDECEA;
+  --silver: #C0C4CC;
+  --silver-light: #D9DCE2;
+  --text: #2B2626;
+  --text-muted: #5E5454;
+
+  /* Semantic Aliases */
+  --bg-page: var(--offwhite);
+  --bg-band: var(--cream);
+  --bg-card: var(--surface);
+  --border-subtle: var(--silver-light);
+  --border-strong: var(--silver);
+  --accent: var(--red);
+  --accent-hover: var(--red-dark);
+  --success-bg: #E8F5E9;
+  --success-text: #1B5E20;
+  --warning-bg: #FFF3E0;
+  --warning-text: #8A4B00;
+
+  /* Typography */
+  --font-display: 'Fredoka', ui-rounded, 'Hiragino Maru Gothic ProN', sans-serif;
+  --font-body: 'Nunito', ui-rounded, system-ui, -apple-system, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.78rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: clamp(1.5rem, 2.6vw, 2.05rem);
+  --text-3xl: clamp(2rem, 4.2vw, 3.1rem);
+  --text-hero: clamp(2.45rem, 6.2vw, 4.6rem);
+
+  /* Radii */
+  --radius-xs: 10px;
+  --radius-sm: 14px;
+  --radius-md: 20px;
+  --radius-lg: 26px;
+  --radius-xl: 34px;
+  --radius-pill: 999px;
+
+  /* Soft Charcoal-Tinted Shadows */
+  --shadow-xs: 0 2px 6px rgba(43, 38, 38, 0.05);
+  --shadow-sm: 0 6px 18px rgba(43, 38, 38, 0.07);
+  --shadow-md: 0 14px 32px rgba(43, 38, 38, 0.10);
+  --shadow-lg: 0 24px 56px rgba(43, 38, 38, 0.14);
+  --shadow-red: 0 10px 24px rgba(198, 40, 40, 0.24);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Layout */
+  --container-max: 1260px;
+  --header-height: 76px;
+  --header-height-mobile: 66px;
+  --bottom-nav-height: 68px;
+  --tap-min: 44px;
+
+  /* Layers */
+  --z-base: 1;
+  --z-sticky: 30;
+  --z-header: 50;
+  --z-bottom-nav: 55;
+  --z-backdrop: 80;
+  --z-drawer: 90;
+  --z-toast: 120;
+
+  /* Transitions (GPU properties only) */
+  --ease-bubbly: cubic-bezier(0.34, 1.45, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 320ms;
+  --dur-slow: 520ms;
+}

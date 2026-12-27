@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="studioGlow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#FAF8F2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F2EBD9" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="softShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2B2626" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2B2626" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassHi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#2B2626" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#studioGlow)"/>
+  <circle cx="200" cy="196" r="142" fill="#FFF4DC" opacity="0.65"/>
+  <circle cx="200" cy="196" r="142" fill="none" stroke="#C0C4CC" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.55"/>
+  <ellipse cx="200" cy="316" rx="108" ry="22" fill="url(#softShadow)"/>
+  
+  <g filter="url(#drop)">
+    <path d="M116 122 Q200 96 286 138" fill="none" stroke="#4E8C4A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M148 118 L142 162 M200 112 L200 166 M252 124 L258 172" stroke="#4E8C4A" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="136" cy="212" r="46" fill="#C62828" stroke="#2B2626" stroke-width="3"/>
+    <circle cx="258" cy="218" r="46" fill="#D93B30" stroke="#2B2626" stroke-width="3"/>
+    <circle cx="198" cy="248" r="50" fill="#C62828" stroke="#2B2626" stroke-width="3"/>
+    <ellipse cx="122" cy="194" rx="9" ry="15" transform="rotate(-24 122 194)" fill="#FFF4DC" opacity="0.5"/>
+    <ellipse cx="244" cy="200" rx="9" ry="15" transform="rotate(-24 244 200)" fill="#FFF4DC" opacity="0.5"/>
+    <ellipse cx="182" cy="228" rx="10" ry="18" transform="rotate(-24 182 228)" fill="#FFF4DC" opacity="0.55"/>
+    <path d="M126 168 L138 156 L146 172 Z M246 174 L258 162 L268 178 Z M184 202 L198 188 L212 204 Z" fill="#4E8C4A" stroke="#2B2626" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+
+</svg>

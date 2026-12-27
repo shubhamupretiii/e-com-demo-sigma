@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="studioGlow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#FAF8F2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F2EBD9" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="softShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2B2626" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2B2626" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassHi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#2B2626" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#studioGlow)"/>
+  <circle cx="200" cy="196" r="142" fill="#FFF4DC" opacity="0.65"/>
+  <circle cx="200" cy="196" r="142" fill="none" stroke="#C0C4CC" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.55"/>
+  <ellipse cx="200" cy="316" rx="108" ry="22" fill="url(#softShadow)"/>
+  
+  <defs>
+    <pattern id="plaid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#C62828"/>
+      <rect x="0" y="10" width="32" height="10" fill="#2B2626" opacity="0.32"/>
+      <rect x="10" y="0" width="10" height="32" fill="#2B2626" opacity="0.32"/>
+      <rect x="0" y="25" width="32" height="3" fill="#FFF4DC" opacity="0.45"/>
+      <rect x="25" y="0" width="3" height="32" fill="#FFF4DC" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <g filter="url(#drop)">
+    <path d="M136 106 L82 146 L70 256 L108 264 L126 184 L126 296 Q126 306 138 306 L262 306 Q274 306 274 296 L274 184 L292 264 L330 256 L318 146 L264 106 L228 96 Q200 120 172 96 Z" fill="url(#plaid)" stroke="#2B2626" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M172 96 L152 126 L200 132 Z M228 96 L248 126 L200 132 Z" fill="#FFF4DC" stroke="#2B2626" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="193" y="128" width="14" height="178" fill="#9E1F1F" stroke="#2B2626" stroke-width="2"/>
+    <circle cx="200" cy="152" r="4" fill="#FFF4DC"/>
+    <circle cx="200" cy="186" r="4" fill="#FFF4DC"/>
+    <circle cx="200" cy="220" r="4" fill="#FFF4DC"/>
+    <circle cx="200" cy="254" r="4" fill="#FFF4DC"/>
+    <circle cx="200" cy="288" r="4" fill="#FFF4DC"/>
+    <rect x="140" y="170" width="40" height="44" rx="5" fill="#9E1F1F" stroke="#2B2626" stroke-width="2.5"/>
+    <rect x="220" y="170" width="40" height="44" rx="5" fill="#9E1F1F" stroke="#2B2626" stroke-width="2.5"/>
+    <path d="M140 170 L180 170 L180 184 L160 192 L140 184 Z M220 170 L260 170 L260 184 L240 192 L220 184 Z" fill="#C62828" stroke="#2B2626" stroke-width="2"/>
+  </g>
+
+</svg>

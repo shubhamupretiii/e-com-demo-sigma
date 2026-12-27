@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Contact Us — Tote &amp; Toast</title>
+  <meta name="description" content="Say hello to Tote &amp; Toast with sizing questions, grocery feedback, or demo store notes.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/info.css">
+</head>
+<body data-info-page="contact">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div id="breadcrumbs"></div>
+        <h1 class="page-hero__title">Say Hello!</h1>
+        <p class="page-hero__desc">Questions about fit, freshness, or delivery windows? Send us a quick note (demo form).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container story-split" style="align-items:start;">
+        <div class="info-grid" style="gap:16px;">
+          <div class="panel">
+            <h2 style="font-size:1.15rem; margin-bottom:6px;">Storefront &amp; Hours</h2>
+            <p class="muted" style="margin:0;">42 Maple Lane, Market Quarter<br>Mon – Sun: 7:00 AM – 9:00 PM</p>
+          </div>
+          <div class="panel">
+            <h2 style="font-size:1.15rem; margin-bottom:6px;">Direct Contact</h2>
+            <p class="muted" style="margin:0;">Email: hello@toteandtoast.demo<br>Phone: +1 (555) 014-8920</p>
+          </div>
+          <div class="panel" style="background:var(--cream);">
+            <h2 style="font-size:1.15rem; margin-bottom:6px;">Need quick answers?</h2>
+            <p class="muted" style="margin:0 0 12px;">Check our FAQ for sizing guides, coupons, and freshness promises.</p>
+            <a class="btn btn--cream btn--sm" href="faq.html">Visit FAQ</a>
+          </div>
+        </div>
+
+        <form class="panel" id="contact-form" style="display:flex; flex-direction:column; gap:14px;" novalidate>
+          <h2 style="font-size:1.3rem; margin:0;">Send a Message</h2>
+          <div class="field">
+            <label class="field__label" for="ct-name">Your Name *</label>
+            <input class="field__input" id="ct-name" name="name" type="text" placeholder="Sam Taylor" required>
+            <span class="field__error" data-err="name"></span>
+          </div>
+          <div class="field">
+            <label class="field__label" for="ct-email">Email Address *</label>
+            <input class="field__input" id="ct-email" name="email" type="email" placeholder="sam@example.com" required>
+            <span class="field__error" data-err="email"></span>
+          </div>
+          <div class="field">
+            <label class="field__label" for="ct-topic">Topic</label>
+            <select class="field__select" id="ct-topic" name="topic">
+              <option>Clothes &amp; Sizing</option>
+              <option>Fresh Grocery &amp; Delivery</option>
+              <option>Coupons &amp; Orders</option>
+              <option>General Hello</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="ct-message">Message *</label>
+            <textarea class="field__textarea" id="ct-message" name="message" placeholder="How can we help?" required></textarea>
+            <span class="field__error" data-err="message"></span>
+          </div>
+          <button class="btn btn--primary btn--lg" type="submit">Send Message (Demo)</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script type="module" src="js/pages/info.js"></script>
+</body>
+</html>

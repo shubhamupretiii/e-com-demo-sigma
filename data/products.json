@@ -1,0 +1,1111 @@
+{
+  "storeName": "Tote & Toast",
+  "coupons": [
+    {
+      "code": "WELCOME10",
+      "type": "percent",
+      "value": 10,
+      "minSubtotal": 0,
+      "description": "10% off your entire order"
+    },
+    {
+      "code": "FRESH20",
+      "type": "categoryPercent",
+      "category": "grocery",
+      "value": 20,
+      "minSubtotal": 300,
+      "description": "20% off all grocery items (₹300+ min)"
+    },
+    {
+      "code": "TOTE200",
+      "type": "fixed",
+      "value": 200,
+      "minSubtotal": 1999,
+      "description": "₹200 off orders of ₹1,999 or more"
+    },
+    {
+      "code": "FREESHIP",
+      "type": "shipping",
+      "value": 0,
+      "minSubtotal": 0,
+      "description": "Free standard delivery on any order"
+    }
+  ],
+  "faqs": [
+    {
+      "category": "Orders & Delivery",
+      "question": "How fast do clothes and groceries arrive?",
+      "answer": "Groceries ship in chilled totes with same-day or next-day 2-hour delivery slots. Clothes ride along in the same bag or arrive within 2â€“3 business days if packed separately."
+    },
+    {
+      "category": "Orders & Delivery",
+      "question": "Can I combine clothes and groceries in one checkout?",
+      "answer": "Yes! That is the whole joy of Tote & Toast. Add outfits and pantry staples to one cart, pick one delivery slot, and enjoy free delivery over ₹999."
+    },
+    {
+      "category": "Orders & Delivery",
+      "question": "Is this a real store or a frontend demo?",
+      "answer": "This is a frontend-only demo storefront. Cart, wishlist, coupons, login UI, and checkout all run locally in your browser via localStorage with zero real payments."
+    },
+    {
+      "category": "Sizing & Quality",
+      "question": "How do your clothing sizes run?",
+      "answer": "All adult basics follow a relaxed, true-to-size fit. Kids pieces include extra room for play and layering. Check the size selector notes on each product page before adding to cart."
+    },
+    {
+      "category": "Freshness & Returns",
+      "question": "What is your freshness promise on groceries?",
+      "answer": "Every fruit, vegetable, and dairy pick is inspected right before packing. If anything arrives bruised or less than crisp, we replace or credit it â€” no fuss."
+    },
+    {
+      "category": "Freshness & Returns",
+      "question": "Can I return or exchange clothing items?",
+      "answer": "Unworn clothes with tags intact can be exchanged or returned within 30 days. Free size swaps are included on all Men, Women, and Kids apparel."
+    },
+    {
+      "category": "Coupons & Payments",
+      "question": "Which demo coupon codes can I try in the cart?",
+      "answer": "Try WELCOME10 (10% off), FRESH20 (20% off groceries over ₹300), TOTE200 (₹200 off ₹1,999+), or FREESHIP for free delivery."
+    }
+  ],
+  "products": [
+    {
+      "id": "cl-01",
+      "name": "Ribbed Crewneck Tee",
+      "category": "clothes",
+      "subcategory": "Men",
+      "price": 699,
+      "compareAtPrice": 899,
+      "rating": 4.8,
+      "reviewCount": 142,
+      "badge": "Best Seller",
+      "isFeatured": true,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-01.svg",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Cream",
+          "hex": "#FFF4DC"
+        },
+        {
+          "name": "Cherry Red",
+          "hex": "#C62828"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#2B2626"
+        }
+      ],
+      "shortDescription": "Heavyweight breathable cotton tee with soft ribbed collar and everyday drape.",
+      "description": "Cut from combed 240gsm organic cotton with just enough structure to wear solo or layered under an overshirt. Pre-washed for zero surprise shrinkage and finished with a neat red locker loop inside the collar.",
+      "details": [
+        "100% combed organic cotton (240gsm)",
+        "Relaxed boxy fit, true to size",
+        "Machine wash cold, tumble dry low",
+        "Ethically stitched in small batches"
+      ],
+      "tags": [
+        "tee",
+        "shirt",
+        "men",
+        "cotton",
+        "crewneck",
+        "casual",
+        "top",
+        "basic"
+      ]
+    },
+    {
+      "id": "cl-02",
+      "name": "Relaxed Chino Joggers",
+      "category": "clothes",
+      "subcategory": "Men",
+      "price": 1299,
+      "compareAtPrice": null,
+      "rating": 4.6,
+      "reviewCount": 89,
+      "badge": null,
+      "isFeatured": false,
+      "isNew": true,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-02.svg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Sand",
+          "hex": "#D8C6A8"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#2B2626"
+        },
+        {
+          "name": "Slate Navy",
+          "hex": "#344154"
+        }
+      ],
+      "shortDescription": "Stretch cotton-twill joggers that look sharp enough for coffee runs.",
+      "description": "All the ease of weekend sweats dressed up in crisp brushed twill. Designed with an elasticated drawstring waist, deep side pockets, and subtly tapered cuffs.",
+      "details": [
+        "98% cotton twill, 2% elastane stretch",
+        "Hidden coin pocket and zip back pocket",
+        "Tapered ankle with soft rib cuff",
+        "Easy machine wash care"
+      ],
+      "tags": [
+        "pants",
+        "joggers",
+        "chino",
+        "men",
+        "bottoms",
+        "casual"
+      ]
+    },
+    {
+      "id": "cl-03",
+      "name": "Brushed Flannel Overshirt",
+      "category": "clothes",
+      "subcategory": "Men",
+      "price": 1699,
+      "compareAtPrice": 2099,
+      "rating": 4.9,
+      "reviewCount": 116,
+      "badge": "20% Off",
+      "isFeatured": true,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-03.svg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Cherry Plaid",
+          "hex": "#C62828"
+        },
+        {
+          "name": "Cream Oat",
+          "hex": "#EFE3C6"
+        }
+      ],
+      "shortDescription": "Double-brushed cotton flannel built for crisp mornings and easy layering.",
+      "description": "Soft inside and out, this mid-weight overshirt replaces bulky hoodies with crisp utility pockets and horn-effect buttons. Wear it buttoned up or thrown open over our Ribbed Crewneck Tee.",
+      "details": [
+        "Double-brushed 100% cotton flannel",
+        "Dual chest pockets with flap closure",
+        "Straight hem with side vents",
+        "Pre-softened garment wash"
+      ],
+      "tags": [
+        "flannel",
+        "shirt",
+        "overshirt",
+        "jacket",
+        "men",
+        "layer",
+        "red"
+      ]
+    },
+    {
+      "id": "cl-04",
+      "name": "Everyday Canvas Jacket",
+      "category": "clothes",
+      "subcategory": "Men",
+      "price": 2499,
+      "compareAtPrice": null,
+      "rating": 4.7,
+      "reviewCount": 64,
+      "badge": "New",
+      "isFeatured": false,
+      "isNew": true,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-04.svg",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Oat Cream",
+          "hex": "#E7D9BE"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#2B2626"
+        }
+      ],
+      "shortDescription": "Durable chore-inspired cotton canvas jacket with roomy market pockets.",
+      "description": "A timeless utility jacket built for farmers-market hauls and breezy commutes. Unlined for year-round versatility with reinforced stitching and three generous patch pockets.",
+      "details": [
+        "12oz organic cotton duck canvas",
+        "3 roomy patch pockets + 1 inner pocket",
+        "Matte metal snap cuffs",
+        "Boxy layer-friendly silhouette"
+      ],
+      "tags": [
+        "jacket",
+        "canvas",
+        "chore",
+        "men",
+        "outerwear",
+        "coat"
+      ]
+    },
+    {
+      "id": "cl-05",
+      "name": "Linen Wrap Dress",
+      "category": "clothes",
+      "subcategory": "Women",
+      "price": 1999,
+      "compareAtPrice": 2499,
+      "rating": 4.9,
+      "reviewCount": 198,
+      "badge": "Popular",
+      "isFeatured": true,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-05.svg",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Cream",
+          "hex": "#FFF4DC"
+        },
+        {
+          "name": "Berry Red",
+          "hex": "#C62828"
+        },
+        {
+          "name": "Clay",
+          "hex": "#C87A62"
+        }
+      ],
+      "shortDescription": "Airy European linen midi dress with an adjustable tie waist and hidden pockets.",
+      "description": "Designed to breeze straight from sunny errands to dinner outside. Softly washed linen drapes effortlessly and gets even softer with every wear â€” plus deep side-seam pockets for your phone and keys.",
+      "details": [
+        "100% enzyme-washed European flax linen",
+        "Adjustable wrap tie with inner button",
+        "Deep hidden side-seam pockets",
+        "Mid-calf flattering length"
+      ],
+      "tags": [
+        "dress",
+        "linen",
+        "wrap",
+        "women",
+        "summer",
+        "midi"
+      ]
+    },
+    {
+      "id": "cl-06",
+      "name": "Cropped Knit Cardigan",
+      "category": "clothes",
+      "subcategory": "Women",
+      "price": 1499,
+      "compareAtPrice": null,
+      "rating": 4.7,
+      "reviewCount": 127,
+      "badge": "New",
+      "isFeatured": false,
+      "isNew": true,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-06.svg",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Cherry Red",
+          "hex": "#C62828"
+        },
+        {
+          "name": "Warm Cream",
+          "hex": "#F7EBD1"
+        },
+        {
+          "name": "Pebble",
+          "hex": "#9E9B97"
+        }
+      ],
+      "shortDescription": "Chunky-knit cropped cardigan with glossy buttons and cozy balloon sleeves.",
+      "description": "Soft, bouncy, and joyful â€” this slightly cropped cardigan pairs effortlessly with high-rise denim or slip dresses. Knitted from a breathable cotton-blend yarn that never feels itchy.",
+      "details": [
+        "70% organic cotton, 30% recycled nylon",
+        "Subtle balloon sleeve with ribbed cuff",
+        "Rounded tortoiseshell buttons",
+        "Hand wash or gentle cold cycle"
+      ],
+      "tags": [
+        "cardigan",
+        "sweater",
+        "knit",
+        "women",
+        "red",
+        "top",
+        "cozy"
+      ]
+    },
+    {
+      "id": "cl-07",
+      "name": "High-Rise Mom Jeans",
+      "category": "clothes",
+      "subcategory": "Women",
+      "price": 1799,
+      "compareAtPrice": null,
+      "rating": 4.6,
+      "reviewCount": 94,
+      "badge": null,
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-07.svg",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Vintage Blue",
+          "hex": "#7D9EC0"
+        },
+        {
+          "name": "Washed Charcoal",
+          "hex": "#3C3939"
+        }
+      ],
+      "shortDescription": "Vintage-inspired tapered denim with a comfortable high waist and gentle ease.",
+      "description": "Crafted from low-stretch heritage denim that molds to you after one wear without losing its shape. Roomy through the thigh with a clean ankle-grazing taper.",
+      "details": [
+        "99% cotton denim, 1% comfort stretch",
+        "Classic 5-pocket styling & zip fly",
+        "28-inch ankle-length inseam",
+        "Water-saving stone wash finish"
+      ],
+      "tags": [
+        "jeans",
+        "denim",
+        "pants",
+        "women",
+        "bottoms",
+        "high-rise"
+      ]
+    },
+    {
+      "id": "cl-08",
+      "name": "Puff-Sleeve Poplin Shirt",
+      "category": "clothes",
+      "subcategory": "Women",
+      "price": 1199,
+      "compareAtPrice": 1499,
+      "rating": 4.8,
+      "reviewCount": 73,
+      "badge": "Sale",
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-08.svg",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Off-White",
+          "hex": "#FAF8F2"
+        },
+        {
+          "name": "Cream",
+          "hex": "#FFF4DC"
+        },
+        {
+          "name": "Blush",
+          "hex": "#E9B9B9"
+        }
+      ],
+      "shortDescription": "Crisp cotton poplin blouse with gentle gathered sleeves and pearly buttons.",
+      "description": "A cheerful update to the everyday button-down. Lightweight poplin keeps you cool while softly sculpted elbow sleeves add a playful editorial silhouette.",
+      "details": [
+        "100% crisp cotton poplin",
+        "Mother-of-pearl style buttons",
+        "Rounded shirttail hem",
+        "Easy-iron finish"
+      ],
+      "tags": [
+        "blouse",
+        "shirt",
+        "poplin",
+        "women",
+        "top",
+        "white"
+      ]
+    },
+    {
+      "id": "cl-09",
+      "name": "Striped Cotton Hoodie",
+      "category": "clothes",
+      "subcategory": "Kids",
+      "price": 899,
+      "compareAtPrice": 1149,
+      "rating": 4.9,
+      "reviewCount": 161,
+      "badge": "Kids Fav",
+      "isFeatured": true,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-09.svg",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        {
+          "name": "Red Stripe",
+          "hex": "#C62828"
+        },
+        {
+          "name": "Cream Stripe",
+          "hex": "#FFF4DC"
+        }
+      ],
+      "shortDescription": "Playground-ready French terry hoodie with bold cheerful stripes and kangaroo pocket.",
+      "description": "Built for tree climbs, scooters, and weekend pancake mornings. Ultra-soft loopback cotton terry breathes nicely without overheating, finished with tagless neck comfort.",
+      "details": [
+        "100% organic French terry cotton",
+        "Drawstring-free safe hood design",
+        "Roomy kangaroo pocket for treasures",
+        "Tagless interior label"
+      ],
+      "tags": [
+        "hoodie",
+        "kids",
+        "striped",
+        "sweatshirt",
+        "red",
+        "play"
+      ]
+    },
+    {
+      "id": "cl-10",
+      "name": "Denim Dungaree Set",
+      "category": "clothes",
+      "subcategory": "Kids",
+      "price": 1199,
+      "compareAtPrice": null,
+      "rating": 4.8,
+      "reviewCount": 82,
+      "badge": "2-Piece",
+      "isFeatured": false,
+      "isNew": true,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-10.svg",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y"
+      ],
+      "colors": [
+        {
+          "name": "Soft Blue",
+          "hex": "#7D9EC0"
+        },
+        {
+          "name": "Ecru Cream",
+          "hex": "#EFE6D2"
+        }
+      ],
+      "shortDescription": "Soft denim overalls paired with a matching cream cotton tee underneath.",
+      "description": "An instant outfit with zero morning debates. Adjustable shoulder straps grow along with your little one while snap leg openings make dressing quick and easy.",
+      "details": [
+        "Includes overalls + cream crewneck tee",
+        "Adjustable brass-tone clasp straps",
+        "Soft washed lightweight denim",
+        "Reinforced knees for extra durability"
+      ],
+      "tags": [
+        "dungaree",
+        "overalls",
+        "kids",
+        "denim",
+        "set",
+        "outfit"
+      ]
+    },
+    {
+      "id": "cl-11",
+      "name": "Cozy Fleece Pullover",
+      "category": "clothes",
+      "subcategory": "Kids",
+      "price": 799,
+      "compareAtPrice": null,
+      "rating": 4.7,
+      "reviewCount": 105,
+      "badge": null,
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-11.svg",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        {
+          "name": "Cream",
+          "hex": "#FFF4DC"
+        },
+        {
+          "name": "Cherry Red",
+          "hex": "#C62828"
+        },
+        {
+          "name": "Sage",
+          "hex": "#A9BEA8"
+        }
+      ],
+      "shortDescription": "Cloud-soft brushed fleece quarter-snap pullover with contrast trim.",
+      "description": "Warm without the weight. Easy snap placket lets kids pop it on themselves, while soft elastic cuffs lock out chilly breezes during park runs.",
+      "details": [
+        "Recycled plush micro-fleece",
+        "Easy snap neckline placket",
+        "Anti-pill finish stays fluffy",
+        "Name label sewn inside hem"
+      ],
+      "tags": [
+        "fleece",
+        "pullover",
+        "kids",
+        "warm",
+        "sweater"
+      ]
+    },
+    {
+      "id": "cl-12",
+      "name": "Dino Rainbreaker",
+      "category": "clothes",
+      "subcategory": "Kids",
+      "price": 1099,
+      "compareAtPrice": 1349,
+      "rating": 4.9,
+      "reviewCount": 67,
+      "badge": "Sale",
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/cl-12.svg",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        {
+          "name": "Poppy Red",
+          "hex": "#C62828"
+        },
+        {
+          "name": "Butter Yellow",
+          "hex": "#F1C954"
+        }
+      ],
+      "shortDescription": "Water-resistant hooded shell with playful rounded back ridges for puddle days.",
+      "description": "Turns rainy walks into the best part of the week. Lined in soft striped jersey so it feels cozy over tees, with sealed seams and a reflective back loop.",
+      "details": [
+        "Water-resistant PFC-free outer shell",
+        "Soft cotton-jersey inner lining",
+        "Easy-grip oversized zipper pull",
+        "Reflective safety tab on back"
+      ],
+      "tags": [
+        "raincoat",
+        "jacket",
+        "kids",
+        "dino",
+        "waterproof",
+        "outerwear"
+      ]
+    },
+    {
+      "id": "gr-01",
+      "name": "Honeycrisp Apples",
+      "category": "grocery",
+      "subcategory": "Fruits",
+      "price": 199,
+      "compareAtPrice": 249,
+      "rating": 4.9,
+      "reviewCount": 214,
+      "badge": "Farm Fresh",
+      "isFeatured": true,
+      "isNew": false,
+      "inStock": true,
+      "organic": true,
+      "image": "assets/products/gr-01.svg",
+      "weights": [
+        "500g",
+        "1kg",
+        "2kg"
+      ],
+      "shortDescription": "Crisp, juicy orchard apples with a balanced sweet-tart crunch.",
+      "description": "Hand-picked at peak blush and packed gently to prevent bruising. Ideal for crisp afternoon snacks, lunchbox slices, or warm weekend apple crumble.",
+      "details": [
+        "Certified organic orchard harvest",
+        "Peak-season crisp & juicy texture",
+        "Store chilled for up to 3 weeks",
+        "Washed & packed in recyclable paper"
+      ],
+      "tags": [
+        "apples",
+        "fruit",
+        "honeycrisp",
+        "fresh",
+        "organic",
+        "red",
+        "snack"
+      ]
+    },
+    {
+      "id": "gr-02",
+      "name": "Sweet Strawberries",
+      "category": "grocery",
+      "subcategory": "Fruits",
+      "price": 229,
+      "compareAtPrice": null,
+      "rating": 4.8,
+      "reviewCount": 168,
+      "badge": "Peak Season",
+      "isFeatured": true,
+      "isNew": true,
+      "inStock": true,
+      "organic": true,
+      "image": "assets/products/gr-02.svg",
+      "weights": [
+        "250g",
+        "500g"
+      ],
+      "shortDescription": "Sun-ripened crimson berries bursting with jammy aroma and sweetness.",
+      "description": "Picked early each morning and kept chilled all the way to your doorstep. Spoon them over Greek honey yogurt, toast, or enjoy straight from the punnet.",
+      "details": [
+        "Grown without synthetic pesticides",
+        "Morning-harvested local berry farms",
+        "Breathable vented pulp punnet",
+        "Best enjoyed within 3â€“4 days"
+      ],
+      "tags": [
+        "strawberries",
+        "berries",
+        "fruit",
+        "organic",
+        "sweet",
+        "red"
+      ]
+    },
+    {
+      "id": "gr-03",
+      "name": "Alphonso Mangoes",
+      "category": "grocery",
+      "subcategory": "Fruits",
+      "price": 449,
+      "compareAtPrice": 549,
+      "rating": 4.9,
+      "reviewCount": 133,
+      "badge": "Limited",
+      "isFeatured": false,
+      "isNew": true,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/gr-03.svg",
+      "weights": [
+        "Pack of 4",
+        "Pack of 6"
+      ],
+      "shortDescription": "Golden, silky-smooth mangoes celebrated for rich honeyed fragrance.",
+      "description": "Naturally ripened in hay-lined crates â€” never rushed. Slice them for bright smoothies, sticky rice bowls, or straight off the spoon with a pinch of lime.",
+      "details": [
+        "Naturally tree-ripened variety",
+        "Rich saffron-gold fiberless flesh",
+        "Ripen at room temperature 1â€“2 days",
+        "Cushioned eco shipping tray"
+      ],
+      "tags": [
+        "mango",
+        "mangoes",
+        "fruit",
+        "tropical",
+        "alphonso",
+        "sweet"
+      ]
+    },
+    {
+      "id": "gr-04",
+      "name": "Baby Spinach Pack",
+      "category": "grocery",
+      "subcategory": "Vegetables",
+      "price": 79,
+      "compareAtPrice": null,
+      "rating": 4.7,
+      "reviewCount": 95,
+      "badge": "Triple Washed",
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": true,
+      "image": "assets/products/gr-04.svg",
+      "weights": [
+        "200g",
+        "400g"
+      ],
+      "shortDescription": "Tender bright-green baby leaves triple-washed and ready for salads or sautÃ©.",
+      "description": "Mild, sweet, and iron-rich leaves sealed fresh the morning they're clipped. Toss straight into wraps, pasta, omelets, or berry breakfast smoothies.",
+      "details": [
+        "Organic greenhouse & field grown",
+        "Triple-washed & spin-dried",
+        "Crisp leaves with delicate stems",
+        "Keep refrigerated at 2â€“4Â°C"
+      ],
+      "tags": [
+        "spinach",
+        "vegetables",
+        "greens",
+        "salad",
+        "organic",
+        "veggie"
+      ]
+    },
+    {
+      "id": "gr-05",
+      "name": "Cherry Tomatoes",
+      "category": "grocery",
+      "subcategory": "Vegetables",
+      "price": 99,
+      "compareAtPrice": null,
+      "rating": 4.8,
+      "reviewCount": 141,
+      "badge": "On the Vine",
+      "isFeatured": true,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/gr-05.svg",
+      "weights": [
+        "250g",
+        "500g"
+      ],
+      "shortDescription": "Glossy vine-ripened cherry tomatoes with a snappy pop and sweet finish.",
+      "description": "Bursting with garden aroma, these bite-sized tomatoes roast beautifully in olive oil or brighten up quick weeknight salads and toast.",
+      "details": [
+        "Vine-ripened for natural sweetness",
+        "High Brix sugar-acid balance",
+        "Store on counter for best flavor",
+        "Zero plastic inner wrap"
+      ],
+      "tags": [
+        "tomatoes",
+        "cherry",
+        "vegetables",
+        "vine",
+        "salad",
+        "red"
+      ]
+    },
+    {
+      "id": "gr-06",
+      "name": "Organic Whole Milk",
+      "category": "grocery",
+      "subcategory": "Dairy",
+      "price": 119,
+      "compareAtPrice": null,
+      "rating": 4.9,
+      "reviewCount": 184,
+      "badge": "Pasture Raised",
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": true,
+      "image": "assets/products/gr-06.svg",
+      "weights": [
+        "1L",
+        "2L"
+      ],
+      "shortDescription": "Creamy pasture-raised whole milk bottled fresh in chilled glass.",
+      "description": "From small family dairies where cows graze outdoors year-round. Gently pasteurized to preserve clean, naturally sweet richness for coffee, cereal, and baking.",
+      "details": [
+        "100% grass-fed organic whole milk",
+        "No added hormones or preservatives",
+        "Bottled in chilled reusable glass",
+        "Delivered cold in insulated totes"
+      ],
+      "tags": [
+        "milk",
+        "dairy",
+        "organic",
+        "whole milk",
+        "breakfast",
+        "bottle"
+      ]
+    },
+    {
+      "id": "gr-07",
+      "name": "Greek Honey Yogurt",
+      "category": "grocery",
+      "subcategory": "Dairy",
+      "price": 179,
+      "compareAtPrice": 219,
+      "rating": 4.8,
+      "reviewCount": 122,
+      "badge": "Save ₹40",
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/gr-07.svg",
+      "weights": [
+        "400g",
+        "800g"
+      ],
+      "shortDescription": "Thick, velvety strained yogurt swirled with golden wildflower honey.",
+      "description": "Strained slowly for spoon-standing creaminess and packed with live cultures plus natural protein. Lovely with berries, granola, or warm pancakes.",
+      "details": [
+        "15g protein per serving",
+        "Real wildflower honey swirl",
+        "Live & active probiotic cultures",
+        "Gluten-free & gelatin-free"
+      ],
+      "tags": [
+        "yogurt",
+        "greek",
+        "honey",
+        "dairy",
+        "breakfast",
+        "protein"
+      ]
+    },
+    {
+      "id": "gr-08",
+      "name": "Sea Salt Kettle Chips",
+      "category": "grocery",
+      "subcategory": "Snacks",
+      "price": 129,
+      "compareAtPrice": null,
+      "rating": 4.7,
+      "reviewCount": 176,
+      "badge": "Crunchy",
+      "isFeatured": true,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/gr-08.svg",
+      "weights": [
+        "150g",
+        "300g"
+      ],
+      "shortDescription": "Small-batch skin-on potatoes kettle-cooked in sunflower oil with flaky sea salt.",
+      "description": "Only three honest ingredients: golden farm potatoes, expeller-pressed sunflower oil, and a generous dusting of Atlantic flaky sea salt. Extra loud crunch guaranteed.",
+      "details": [
+        "Only 3 simple pantry ingredients",
+        "Skin-on thick-cut potato slices",
+        "Cooked in small batches",
+        "Vegan & gluten-free snack"
+      ],
+      "tags": [
+        "chips",
+        "crisps",
+        "snack",
+        "sea salt",
+        "kettle",
+        "salty"
+      ]
+    },
+    {
+      "id": "gr-09",
+      "name": "Dark Chocolate Almonds",
+      "category": "grocery",
+      "subcategory": "Snacks",
+      "price": 299,
+      "compareAtPrice": null,
+      "rating": 4.9,
+      "reviewCount": 109,
+      "badge": "Bestseller",
+      "isFeatured": false,
+      "isNew": true,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/gr-09.svg",
+      "weights": [
+        "200g",
+        "400g"
+      ],
+      "shortDescription": "Slow-roasted California almonds tumbled in silky 70% dark cocoa.",
+      "description": "The ultimate desk-drawer pick-me-up. Crunchy roasted almonds wrapped in a generous shell of fair-trade dark chocolate with a whisper of espresso and sea salt.",
+      "details": [
+        "70% fair-trade dark chocolate",
+        "Dry-roasted whole almonds",
+        "Lightly dusted with cocoa powder",
+        "Resealable freshness pouch"
+      ],
+      "tags": [
+        "almonds",
+        "chocolate",
+        "snack",
+        "sweet",
+        "nuts",
+        "dark"
+      ]
+    },
+    {
+      "id": "gr-10",
+      "name": "Oat Cranberry Cookies",
+      "category": "grocery",
+      "subcategory": "Snacks",
+      "price": 169,
+      "compareAtPrice": null,
+      "rating": 4.8,
+      "reviewCount": 148,
+      "badge": "Baked Daily",
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/gr-10.svg",
+      "weights": [
+        "220g",
+        "440g"
+      ],
+      "shortDescription": "Chewy golden rolled-oat cookies studded with tart ruby cranberries.",
+      "description": "Crisp around the edges, tender in the middle, and baked with cultured butter, brown sugar, and rolled whole oats for a nostalgic afternoon tea treat.",
+      "details": [
+        "Real butter & whole rolled oats",
+        "Chewy ruby dried cranberries",
+        "No artificial flavors or colors",
+        "8 bakery-size cookies per 220g pack"
+      ],
+      "tags": [
+        "cookies",
+        "biscuits",
+        "oat",
+        "cranberry",
+        "snack",
+        "bakery"
+      ]
+    },
+    {
+      "id": "gr-11",
+      "name": "Aged Basmati Rice",
+      "category": "grocery",
+      "subcategory": "Staples",
+      "price": 249,
+      "compareAtPrice": null,
+      "rating": 4.8,
+      "reviewCount": 91,
+      "badge": "2-Yr Aged",
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": false,
+      "image": "assets/products/gr-11.svg",
+      "weights": [
+        "1kg",
+        "2kg",
+        "5kg"
+      ],
+      "shortDescription": "Extra-long aromatic basmati grains aged two years for fluffy separation.",
+      "description": "Aromatic Himalayan-foothill basmati aged naturally so every grain stretches tall and stays delicate and non-sticky. Ideal for fragrant pilafs, bowls, and curries.",
+      "details": [
+        "Naturally aged for 24 months",
+        "Extra-long non-sticky slender grain",
+        "Naturally gluten-free pantry staple",
+        "Sturdy stitched cotton-paper sack"
+      ],
+      "tags": [
+        "rice",
+        "basmati",
+        "staples",
+        "pantry",
+        "grain",
+        "cooking"
+      ]
+    },
+    {
+      "id": "gr-12",
+      "name": "Extra Virgin Olive Oil",
+      "category": "grocery",
+      "subcategory": "Staples",
+      "price": 599,
+      "compareAtPrice": 749,
+      "rating": 4.9,
+      "reviewCount": 157,
+      "badge": "Cold Pressed",
+      "isFeatured": false,
+      "isNew": false,
+      "inStock": true,
+      "organic": true,
+      "image": "assets/products/gr-12.svg",
+      "weights": [
+        "500ml",
+        "1L"
+      ],
+      "shortDescription": "Peppery first-harvest cold-pressed olive oil for drizzling, dipping, and roasting.",
+      "description": "Single-origin organic olives pressed within hours of harvest and bottled in UV-protective dark glass to lock in grassy bright notes and velvety finish.",
+      "details": [
+        "First cold-pressed extra virgin",
+        "Single-origin organic olive harvest",
+        "Dark tinted glass preserves flavor",
+        "Rich in natural polyphenols"
+      ],
+      "tags": [
+        "olive oil",
+        "oil",
+        "staples",
+        "pantry",
+        "organic",
+        "cooking"
+      ]
+    }
+  ]
+}
